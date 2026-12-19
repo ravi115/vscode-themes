@@ -44,7 +44,7 @@ The editor, side bars, tabs and terminal stay dark.
 
 ## File icons
 
-The extension includes **Material Ember Icons**: the full [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme) set, with a teal coffee cup for Java files. To turn it on, open the Command Palette, run **Preferences: File Icon Theme** and pick **Material Ember Icons**.
+The extension includes **Material Ember Icons**: the full [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme) set, with a teal coffee cup for Java files and extra folder icons for names like `knowledgebase`, `rest`, `mcp` and `impl`. To turn it on, open the Command Palette, run **Preferences: File Icon Theme** and pick **Material Ember Icons**.
 
 The icons are by Material Extensions under the MIT licence (see `icon-theme/LICENSE-material-icon-theme.txt`).
 

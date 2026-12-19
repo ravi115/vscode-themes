@@ -4,7 +4,11 @@ Colour themes for Visual Studio Code. Each folder in `themes/` is a separate ext
 
 | Theme | Folder | Variants |
 |---|---|---|
-| Material Ember Night | [`themes/material-ember-night`](themes/material-ember-night) | Coral, Teal, Blue, Green, Purple, Amber, plus Material Ember Icons |
+| [Material Ember Night](https://marketplace.visualstudio.com/items?itemName=ravi115ranjan.material-ember-night) | [`themes/material-ember-night`](themes/material-ember-night) | Coral, Teal, Blue, Green, Purple, Amber, plus Material Ember Icons |
+
+![Material Ember Night](https://raw.githubusercontent.com/ravi115/vscode-themes/main/themes/material-ember-night/images/preview.png)
+
+![Accent variants](https://raw.githubusercontent.com/ravi115/vscode-themes/main/themes/material-ember-night/images/variants.png)
 
 ## Layout
 
