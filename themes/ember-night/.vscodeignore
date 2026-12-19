@@ -1,0 +1,5 @@
+src/**
+icons/alternatives/**
+**/*.py
+**/__pycache__/**
+.DS_Store

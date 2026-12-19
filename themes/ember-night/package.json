@@ -1,0 +1,76 @@
+{
+  "name": "ember-night",
+  "displayName": "Ember Night",
+  "description": "Material-based dark theme with coloured title and status bars in six accents: Coral, Teal, Blue, Green, Purple and Amber.",
+  "version": "1.0.0",
+  "publisher": "ravi",
+  "author": {
+    "name": "Ravi Ranjan Kumar"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ravi115/vscode-themes.git",
+    "directory": "themes/ember-night"
+  },
+  "bugs": {
+    "url": "https://github.com/ravi115/vscode-themes/issues"
+  },
+  "homepage": "https://github.com/ravi115/vscode-themes/tree/main/themes/ember-night#readme",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "material",
+    "color theme",
+    "coral",
+    "teal",
+    "java"
+  ],
+  "galleryBanner": {
+    "color": "#263238",
+    "theme": "dark"
+  },
+  "extensionPack": [
+    "PKief.material-icon-theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Ember Night Coral",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-night-coral-color-theme.json"
+      },
+      {
+        "label": "Ember Night Teal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-night-teal-color-theme.json"
+      },
+      {
+        "label": "Ember Night Blue",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-night-blue-color-theme.json"
+      },
+      {
+        "label": "Ember Night Green",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-night-green-color-theme.json"
+      },
+      {
+        "label": "Ember Night Purple",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-night-purple-color-theme.json"
+      },
+      {
+        "label": "Ember Night Amber",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-night-amber-color-theme.json"
+      }
+    ]
+  }
+}

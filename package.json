@@ -1,0 +1,16 @@
+{
+  "name": "vscode-themes",
+  "private": true,
+  "description": "Ravi's VS Code themes. Each folder in themes/ is one Marketplace extension.",
+  "license": "MIT",
+  "scripts": {
+    "install-local": "zsh scripts/install-local.sh",
+    "package": "cd themes/$npm_config_theme && vsce package --out ../../dist/",
+    "publish:vsce": "cd themes/$npm_config_theme && vsce publish",
+    "publish:ovsx": "cd themes/$npm_config_theme && ovsx publish"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.0.0",
+    "ovsx": "^0.10.0"
+  }
+}
