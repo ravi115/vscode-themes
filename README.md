@@ -21,7 +21,8 @@ themes/<theme>/        one Marketplace extension
   README.md            the Marketplace page
   CHANGELOG.md         per-release notes
 scripts/
-  install-local.sh     build a theme and install it into this Mac's VS Code
+  install-local.sh     build a theme and install it into this Mac's VS Code (for testing)
+  use-marketplace.sh   switch this Mac back to the published Marketplace copy
 ```
 
 ## Working on a theme
@@ -42,6 +43,8 @@ Reload VS Code (**Developer: Reload Window**) to see the change.
 
 ## Releasing an update
 
-1. Bump `version` in `themes/<theme>/package.json`.
-2. Add an entry to `themes/<theme>/CHANGELOG.md`.
+1. Bump `version` in `themes/<theme>/package.json` and add an entry to `themes/<theme>/CHANGELOG.md`.
+2. Test: `scripts/install-local.sh <theme>`, reload VS Code, check it.
 3. Commit, then tag the release as `<theme>@v<version>`, for example `material-ember-night@v1.1.0`.
+4. Package (`npx vsce package --out ../../dist/` in the theme folder) and publish to the Marketplace.
+5. Once it is live: `scripts/use-marketplace.sh <theme>` swaps the local test build back to the Marketplace copy, so this Mac updates like every other user.
