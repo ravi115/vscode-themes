@@ -2,6 +2,10 @@
 
 A Material dark theme for VS Code with a coloured title bar and status bar. It comes in six accent colours.
 
+![Material Ember Night Coral with Material Ember Icons](https://raw.githubusercontent.com/ravi115/vscode-themes/main/themes/material-ember-night/images/preview.png)
+
+![The six accent variants](https://raw.githubusercontent.com/ravi115/vscode-themes/main/themes/material-ember-night/images/variants.png)
+
 | Variant | Accent |
 |---|---|
 | Material Ember Night Coral | `#ff6b6b` |

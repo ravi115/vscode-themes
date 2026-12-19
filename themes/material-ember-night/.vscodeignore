@@ -1,5 +1,8 @@
 src/**
-icons/alternatives/**
+icons/**
+images/*.svg
+images/preview.png
+images/variants.png
 **/*.py
 **/__pycache__/**
 .DS_Store
