@@ -1,0 +1,81 @@
+{
+  "name": "material-ember-night",
+  "displayName": "Material Ember Night",
+  "description": "Material dark theme with coloured title and status bars in six accents (Coral, Teal, Blue, Green, Purple, Amber), plus Material file icons.",
+  "version": "1.0.0",
+  "publisher": "ravi115ranjan",
+  "author": {
+    "name": "Ravi Ranjan Kumar"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ravi115/vscode-themes.git",
+    "directory": "themes/material-ember-night"
+  },
+  "bugs": {
+    "url": "https://github.com/ravi115/vscode-themes/issues"
+  },
+  "homepage": "https://github.com/ravi115/vscode-themes/tree/main/themes/material-ember-night#readme",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "material",
+    "material theme",
+    "dark theme",
+    "color theme",
+    "icon theme",
+    "file icons",
+    "java"
+  ],
+  "galleryBanner": {
+    "color": "#263238",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Material Ember Night Coral",
+        "uiTheme": "vs-dark",
+        "path": "./themes/material-ember-night-coral-color-theme.json"
+      },
+      {
+        "label": "Material Ember Night Teal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/material-ember-night-teal-color-theme.json"
+      },
+      {
+        "label": "Material Ember Night Blue",
+        "uiTheme": "vs-dark",
+        "path": "./themes/material-ember-night-blue-color-theme.json"
+      },
+      {
+        "label": "Material Ember Night Green",
+        "uiTheme": "vs-dark",
+        "path": "./themes/material-ember-night-green-color-theme.json"
+      },
+      {
+        "label": "Material Ember Night Purple",
+        "uiTheme": "vs-dark",
+        "path": "./themes/material-ember-night-purple-color-theme.json"
+      },
+      {
+        "label": "Material Ember Night Amber",
+        "uiTheme": "vs-dark",
+        "path": "./themes/material-ember-night-amber-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "material-ember-icons",
+        "label": "Material Ember Icons",
+        "path": "./icon-theme/material-ember-icons.json"
+      }
+    ]
+  }
+}
